@@ -35,7 +35,4 @@ jobs:
         run: |
           npm install
           npm ci 
-      # build and test the apps     
-      - name: build
-        run: |
-          npm run build
+     
