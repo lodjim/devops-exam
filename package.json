@@ -1,0 +1,22 @@
+{
+  "name": "devops-exam",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lodjim/devops-exam.git"
+  },
+  "author": "Djim Momar Lo",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/lodjim/devops-exam/issues"
+  },
+  "homepage": "https://github.com/lodjim/devops-exam#readme",
+  "description": "",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
